@@ -13,7 +13,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 $email = (string) filter_input(INPUT_POST, 'email', FILTER_VALIDATE_EMAIL);
 $password = (string) filter_input(INPUT_POST, 'password', FILTER_UNSAFE_RAW);
 
-if ($email === '' || $password === false || $password === '') {
+if ($email === '' || $password === '') {
     header('Location: login.php?error=invalid');
     exit;
 }
