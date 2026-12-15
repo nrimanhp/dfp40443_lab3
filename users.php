@@ -3,7 +3,7 @@
 return [
     'admin@example.com' => [
         'name' => 'Administrator',
-        'hash' => '$2y$10$p4o9/MsJM6Zh7pL78YC.SeE8K/JUVrhB0eokMYIKor148EldirP6W',
+        'hash' => '$2y$10$3lMIAmQz2md0hI6NBnzvnevFQ0L6gOtVVt40CtO0T.PG7X5KaR3XW',
     ],
     'ali@example.com' => [
         'name' => 'Ali bin Abu',
