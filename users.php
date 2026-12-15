@@ -3,10 +3,10 @@
 return [
     'admin@example.com' => [
         'name' => 'Administrator',
-        'hash' => password_hash('Admin123', PASSWORD_BCRYPT),
+        'hash' => '$2y$10$p4o9/MsJM6Zh7pL78YC.SeE8K/JUVrhB0eokMYIKor148EldirP6W',
     ],
     'ali@example.com' => [
         'name' => 'Ali bin Abu',
-        'hash' => password_hash('Ali123', PASSWORD_BCRYPT),
+        'hash' => '$2y$10$FI.1HOd12nJb/KKjVjMEp.rI/aiJbh.cS6O2HNCkuJ5zlGJMqOzIK',
     ],
 ];
